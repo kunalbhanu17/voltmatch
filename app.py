@@ -20,7 +20,7 @@ stations = st.session_state.stations
 drivers = st.session_state.drivers
 batteries = st.session_state.batteries
 
-st.title("🔋 VoltMatch")
+st.title("🔋 VoltMatch by Team VoltMinds")
 st.caption("The right battery for every driver. Simulated data, not real Battery Smart data.")
 swap_tab, station_tab, results_tab = st.tabs(["Swap", "Station", "Results"])
 
